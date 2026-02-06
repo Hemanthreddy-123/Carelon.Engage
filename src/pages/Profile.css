@@ -1,0 +1,398 @@
+/* Profile.css - Clean White Design */
+
+.profile-container {
+    padding: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- HEADER SECTION --- */
+.profile-header-card {
+    background: white;
+    /* Changed from dark gradient to white */
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    /* Subtle shadow per image */
+    border: 1px solid #f3f4f6;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.avatar-wrapper {
+    position: relative;
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+.camera-icon {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #10b981;
+    /* Green camera icon */
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.user-details h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 800;
+    color: #111827;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.premium-badge {
+    color: #9ca3af;
+    /* Faint grey text per image */
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: normal;
+    background: none;
+    padding: 0;
+}
+
+.location-text {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 4px 0 0 0;
+}
+
+.phone-text {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 2px 0 0 0;
+}
+
+.edit-profile-btn {
+    background: #4f46e5;
+    /* Electric Blue/Indigo */
+    color: white;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.edit-profile-btn:hover {
+    background: #4338ca;
+}
+
+/* --- GRID SECTIONS --- */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+@media (min-width: 850px) {
+    .profile-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.info-card,
+.security-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    border: 1px solid #f3f4f6;
+    height: 100%;
+}
+
+.card-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.card-header-row h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.header-icon {
+    color: #9ca3af;
+}
+
+/* Info Fields */
+.info-field-group {
+    margin-bottom: 20px;
+}
+
+.info-field-group label {
+    display: block;
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.info-display-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f9fafb;
+    /* Light Gray Background */
+    border-radius: 8px;
+    border: none;
+    /* No border per design image */
+}
+
+.info-display-box span {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.chevron {
+    color: #9ca3af;
+}
+
+/* Security Items */
+.security-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid #f3f4f6;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.security-item:last-child {
+    margin-bottom: 0;
+}
+
+.sec-icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sec-icon-circle.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.sec-icon-circle.purple {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.sec-details h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.sec-details p {
+    margin: 2px 0 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.status-badge-active {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #10b981;
+    font-weight: 600;
+    margin-left: auto;
+}
+
+.dot {
+    font-size: 8px;
+}
+
+.configure-btn {
+    margin-left: auto;
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+    color: #374151;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* --- QUICK ACTIONS --- */
+.actions-card {
+    margin-top: 0;
+    /* Removing card container style to match image which has floating cards in a grid below */
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+}
+
+.actions-card h2 {
+    margin: 0 0 24px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.quick-actions-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 600px) {
+    .quick-actions-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.action-box {
+    border-radius: 16px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    height: 160px;
+    border: none;
+}
+
+.action-box:hover {
+    transform: translateY(-4px);
+}
+
+/* Specific Pastel Colors */
+.action-box.blue {
+    background: #eff6ff;
+}
+
+/* Light Blue */
+.action-box.blue .action-icon {
+    background: #dbeafe;
+    color: #3b82f6;
+}
+
+.action-box.green {
+    background: #f0fdf4;
+}
+
+/* Light Green */
+.action-box.green .action-icon {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.action-box.purple {
+    background: #faf5ff;
+}
+
+/* Light Purple */
+.action-box.purple .action-icon {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.action-box.orange {
+    background: #fff7ed;
+}
+
+/* Light Orange */
+.action-box.orange .action-icon {
+    background: #ffedd5;
+    color: #f97316;
+}
+
+.action-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Circle icons */
+.action-box span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Dark Mode Overrides */
+.dark-mode .profile-header-card,
+.dark-mode .info-card,
+.dark-mode .security-card {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.dark-mode .user-details h1,
+.dark-mode .card-header-row h2,
+.dark-mode .sec-details h3,
+.dark-mode .actions-card h2 {
+    color: white;
+}
+
+.dark-mode .info-display-box {
+    background: #111827;
+}
+
+.dark-mode .info-display-box span {
+    color: #e5e7eb;
+}
+
+.dark-mode .action-box {
+    opacity: 0.9;
+}

@@ -1,0 +1,687 @@
+/* Record.css - Premium Visuals Upgrade */
+
+/* ... (Keep existing Styles) ... */
+.record-page-container {
+    padding: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ... (Grid, Cards, Modals) ... */
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.activity-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f1f5f9;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.activity-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.card-info {
+    flex: 1;
+}
+
+.card-info h3 {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.card-info p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.4;
+}
+
+.card-arrow {
+    width: 32px;
+    height: 32px;
+    background: #f8fafc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cbd5e1;
+    font-size: 20px;
+    transition: all 0.2s;
+    font-family: monospace;
+}
+
+.activity-card:hover .card-arrow {
+    background: #3b0a79;
+    color: white;
+}
+
+/* MODALS */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-content.post-modal {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.close-btn {
+    border: none;
+    background: #f1f5f9;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+}
+
+.post-modal textarea {
+    width: 100%;
+    height: 150px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 16px;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    margin-bottom: 20px;
+    background: #f8fafc;
+}
+
+.post-modal textarea:focus {
+    border-color: #3b82f6;
+    background: white;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.primary-btn {
+    background: #3b82f6;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+/* MORE MODAL LIST */
+.modal-content.more-modal {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.3s ease;
+    max-height: 80vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.more-modal .activities-list {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.more-activity-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 8px;
+    border-bottom: 1px solid #f1f5f9;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-radius: 12px;
+}
+
+.more-activity-item:last-child {
+    border-bottom: none;
+}
+
+.more-activity-item:hover {
+    background: #f8fafc;
+}
+
+.more-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    transition: all 0.2s;
+}
+
+.more-activity-item:hover .more-icon {
+    background: #eff6ff;
+    color: #3b82f6;
+}
+
+.more-activity-item span {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.more-arrow {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+/* --- FULL SCREEN TRACKERS --- */
+.full-screen-tracker {
+    background: #0f172a;
+    color: white;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 60px;
+    overflow: hidden;
+    position: fixed;
+}
+
+/* GPS Specifics */
+.gps-bg-animation {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, transparent 30%, rgba(16, 185, 129, 0.05) 31%, transparent 32%), radial-gradient(circle at center, transparent 50%, rgba(16, 185, 129, 0.05) 51%, transparent 52%);
+    background-size: 100px 100px;
+    opacity: 0.5;
+    animation: radarRipple 4s infinite linear;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes radarRipple {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scale(1.2);
+        opacity: 0;
+    }
+}
+
+.tracker-header {
+    text-align: center;
+    margin-bottom: 40px;
+    z-index: 10;
+}
+
+.gps-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.gps-status.searching {
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.2);
+    border-color: rgba(251, 191, 36, 0.3);
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.live-coords {
+    font-family: monospace;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.tracker-main-stats {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    z-index: 10;
+}
+
+.primary-stat {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.primary-stat .label {
+    font-size: 14px;
+    color: #94a3b8;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.value-huge {
+    font-size: 72px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+    line-height: 1;
+    margin-top: 10px;
+}
+
+.secondary-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+    padding: 0 20px;
+}
+
+.stat-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 16px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stat-box .label {
+    font-size: 10px;
+    color: #64748b;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.stat-box .value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #f1f5f9;
+}
+
+/* Controls */
+.control-deck {
+    position: absolute;
+    bottom: 40px;
+    display: flex;
+    gap: 24px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 16px 32px;
+    border-radius: 32px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 20;
+}
+
+.control-btn {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.control-btn:hover {
+    transform: scale(1.1);
+}
+
+.control-btn.play {
+    background: #10b981;
+    color: #064e3b;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+}
+
+.control-btn.pause {
+    background: #fbbf24;
+    color: #78350f;
+}
+
+.control-btn.stop {
+    background: #ef4444;
+    color: white;
+    width: 48px;
+    height: 48px;
+    margin-top: 8px;
+}
+
+/* PREMIUM FOCUS UPGRADE */
+.full-screen-tracker.focus-theme {
+    /* Background handled dynamically by inline style */
+    transition: background 0.5s ease;
+}
+
+/* Big BG Emoji */
+.focus-bg-emoji {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 300px;
+    opacity: 0.15;
+    pointer-events: none;
+    filter: blur(2px);
+    z-index: 0;
+}
+
+/* Glassmorphism Classes */
+.glass-content {
+    position: relative;
+    z-index: 10;
+}
+
+.whiteglass {
+    background: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(10px);
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.whiteglass:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Typography Shadows */
+.drop-shadow {
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.focus-bg-pulse {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    opacity: 0.6;
+}
+
+.focus-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    z-index: 10;
+}
+
+.huge-counter.white,
+.huge-timer.white {
+    color: white;
+    font-size: 100px;
+    font-weight: 800;
+    /* Increased size */
+    margin-bottom: 8px;
+}
+
+.focus-label {
+    letter-spacing: 4px;
+    font-weight: 700;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+/* Glass Tap Button */
+.tap-btn.glass-btn {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s cubic-bezier(0.34, 1.56, 0.64, 1);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.tap-btn.glass-btn:active {
+    transform: scale(0.92);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.tap-btn.glass-btn:hover {
+    border-color: white;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.breathing-circle.light {
+    border: 6px solid rgba(255, 255, 255, 0.5);
+    width: 240px;
+    height: 240px;
+}
+
+/* Minimize Button */
+.minimize-btn.whiteglass {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+/* Light Theme Reuse for Steps */
+.light-theme {
+    color: #1e293b;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.huge-counter {
+    font-size: 80px;
+    font-weight: 800;
+    color: #ea580c;
+    margin: 20px 0;
+}
+
+.step-animation {
+    margin: 40px 0;
+    height: 80px;
+}
+
+.walking-icon {
+    color: #ea580c;
+    transition: transform 0.2s;
+}
+
+.walking-icon.animating {
+    animation: walk 0.6s infinite alternate;
+}
+
+@keyframes walk {
+    from {
+        transform: rotate(-10deg) scale(1);
+    }
+
+    to {
+        transform: rotate(10deg) scale(1.1);
+    }
+}
+
+.tracker-controls {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tracker-btn {
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.tracker-btn.start {
+    background: #3b82f6;
+    color: white;
+    box-shadow: 0 10px 20px -10px rgba(59, 130, 246, 0.5);
+}
+
+.tracker-btn.stop {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.minimize-btn {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 50;
+}
+
+/* Dark Mode Overrides */
+.dark-mode .more-modal {
+    background: #1e293b;
+    color: white;
+    border-color: #334155;
+}
+
+.dark-mode .more-activity-item:hover {
+    background: #334155;
+}
+
+.dark-mode .more-icon {
+    background: #334155;
+    color: #94a3b8;
+}
+
+.dark-mode .more-activity-item:hover .more-icon {
+    background: #1e293b;
+    color: #3b82f6;
+}
+
+.dark-mode .more-activity-item span {
+    color: #f1f5f9;
+}

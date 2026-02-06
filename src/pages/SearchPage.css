@@ -1,0 +1,213 @@
+/* SearchPage.css - Premium Universal Hub */
+
+.search-page-container.premium-search {
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 24px;
+    font-family: 'Inter', sans-serif;
+    padding-bottom: 80px;
+}
+
+/* Hero Search Input */
+.search-hero {
+    margin-bottom: 40px;
+}
+
+.search-bar-wrapper {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    border: 1px solid #f1f5f9;
+    transition: all 0.2s;
+}
+
+.search-bar-wrapper:focus-within {
+    box-shadow: 0 15px 50px -12px rgba(59, 130, 246, 0.2);
+    border-color: #bfdbfe;
+    transform: translateY(-2px);
+}
+
+.search-icon-large {
+    color: #94a3b8;
+    margin-right: 12px;
+}
+
+.search-bar-wrapper input {
+    width: 100%;
+    border: none;
+    font-size: 18px;
+    padding: 16px 0;
+    outline: none;
+    color: #1e293b;
+    font-weight: 500;
+}
+
+/* Trending Section */
+.trending-section {
+    margin-bottom: 40px;
+}
+
+.trending-section h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.pills-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.trend-pill {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 13px;
+    color: #475569;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.trend-pill:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    transform: translateY(-1px);
+}
+
+/* Results Section */
+.search-results {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.section-block {}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 16px;
+}
+
+.result-card {
+    background: white;
+    border: 1px solid #f1f5f9;
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    margin-bottom: 12px;
+}
+
+.result-card:hover {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    transform: translateX(4px);
+}
+
+/* People Card Specifics */
+.person-card .result-avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+}
+
+/* Result Info */
+.result-info h5 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.result-info span {
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Program Card Mini */
+.program-card-mini {
+    background: #fafafa;
+}
+
+.cat-badge {
+    font-size: 11px !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: rgba(0, 0, 0, 0.05);
+    padding: 2px 6px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 4px;
+}
+
+/* No Results */
+.no-results-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #94a3b8;
+    font-size: 16px;
+    font-weight: 500;
+    background: #f8fafc;
+    border-radius: 20px;
+    border: 2px dashed #f1f5f9;
+}
+
+/* Dark Mode */
+.dark-mode .premium-search h4,
+.dark-mode .section-title {
+    color: #cbd5e1;
+}
+
+.dark-mode .search-bar-wrapper {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+.dark-mode .search-bar-wrapper input {
+    color: white;
+}
+
+.dark-mode .trend-pill {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+.dark-mode .result-card {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+.dark-mode .result-info h5 {
+    color: white;
+}
+
+.dark-mode .program-card-mini {
+    background: #1f2937;
+}
